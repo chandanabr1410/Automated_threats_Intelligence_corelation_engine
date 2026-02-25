@@ -1,0 +1,14 @@
+flask
+requests
+pandas
+numpy
+scikit-learn
+spacy
+sentence-transformers
+joblib
+pyyaml
+psycopg2-binary
+python-dotenv
+cryptography
+beautifulsoup4
+networkx

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>ATICE Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #eef3f8;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        .header {
+            background: #063970;
+            color: white;
+            padding: 25px 40px;
+            font-size: 28px;
+            font-weight: bold;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .container {
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            width: 480px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 0.4s ease-in-out;
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: #063970;
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        .description {
+            font-size: 16px;
+            margin: 10px 0 20px;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        .api-list code {
+            background: #063970;
+            color: #fff;
+            padding: 4px 8px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 14px;
+            background: #007bff;
+            color: white;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #005fcc;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="header">
+        ATICE Threat Intelligence Dashboard
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <h2>Prototype Dashboard</h2>
+
+            <p class="description">
+                Explore the available API test endpoints listed below.  
+                These endpoints help validate that your backend services are running correctly.
+            </p>
+
+            <div class="api-list">
+                <p>Health Check: <code>/api/health</code></p>
+                <p>Ping Test: <code>/api/ping</code></p>
+                <p>Run ATICE Engine: <code>/run</code></p>
+            </div>
+
+            <button class="btn">Run Threat Intelligence Engine</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
+
